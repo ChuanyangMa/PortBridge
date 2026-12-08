@@ -1,0 +1,10 @@
+.DS_Store
+/PortBridge.app/
+/PortBridge.exe
+/PortBridge.ini
+/macOS-源码/dist/
+**/bin/
+**/obj/
+.vs/
+*.csproj.user
+/Forwardings.json

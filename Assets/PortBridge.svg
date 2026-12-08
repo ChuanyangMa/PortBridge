@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="tile" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#198990"/>
+      <stop offset=".15" stop-color="#107e87"/>
+      <stop offset=".60" stop-color="#0c7882"/>
+      <stop offset="1" stop-color="#076a75"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".14" y2="1">
+      <stop stop-color="#3f9ba1"/>
+      <stop offset=".28" stop-color="#147e86"/>
+      <stop offset="1" stop-color="#075e69"/>
+    </linearGradient>
+    <linearGradient id="enamel" x2=".15" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2f7f7"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 6.6H92C104.2 6.6 111.3 8.7 116.7 14.4C121.4 19.4 122.8 26 122.8 37.8V90.2C122.8 102 121.4 108.6 116.7 113.6C111.3 119.3 104.2 121.4 92 121.4H36C23.8 121.4 16.7 119.3 11.3 113.6C6.6 108.6 5.2 102 5.2 90.2V37.8C5.2 26 6.6 19.4 11.3 14.4C16.7 8.7 23.8 6.6 36 6.6Z"
+        fill="url(#tile)" stroke="url(#edge)" stroke-width=".85"/>
+  <g transform="translate(19 19) scale(3.75)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 7.75H21 M17 4L21 7.75L17 11.5 M21 16.25H3 M7 12.5L3 16.25L7 20"
+          stroke="url(#enamel)" stroke-width="2.2"/>
+  </g>
+</svg>
